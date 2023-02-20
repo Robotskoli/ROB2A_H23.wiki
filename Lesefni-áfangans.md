@@ -4,4 +4,18 @@ Vex pro þar sem innbyggt er í það stillingar fyrir visionsensor, umhverfið 
 veljið **"Download VEXcode Pro V5 - v2.0.5"** fyrir windows.
 Skoðið vel efnið [hér](https://kb.vex.com/hc/en-us/categories/360002333191-V5?sc=vexcode-pro-v5) þar sem farið er í notkun á umhverfi.
 
+#### Rafhlöður
+Lesefni um rafhlöðu er [hér](https://kb.vex.com/hc/en-us/articles/360035590152-Charging-the-V5-Battery), ef rafhlaða sýnir rautt ljós setjið rafhlöðu í hleðslu og resetið rafhlöðuna með því að stínga vír í gat á miðri rafhlöðunni vinstra-megin þá ætti hún að hlaða :-)
+Munið að hlaða eftir hvern tíma.
+
 #### Bygging á vélmenni
+Vélmennið sem notað er kallað Clawboat, leiðbeiningar um uppbyggingu þess eru [hér](https://content.vexrobotics.com/docs/V5-Clawbot-BuildInstructions-0720.pdf) Farið yfir vélmennið og ath með lausar rær og bolta, lagið líka víra og tengingar ef þarf.
+
+#### Tæknilegar upplýsingar
+Lesefni fyrir vél og rafbúnað eru [hér](https://kb.vex.com/hc/en-us/categories/360002333191-V5) veljið eftir þörfum Electronics fyrir sensora og tölvu eða Mechanical fyrir t.d mótora.
+
+#### Kraftar og tog
+Lesefni fyrir stangakrafta er [hér](https://skyciv.com/docs/tutorials/truss-tutorials/tutorial-for-truss-method-of-joints/) annað efni kemur frá kennara.
+Prófað verður úr þessu efni með skriflegu prófi, nemendur eiga koma með skriffæri í alla tíma í vélmennumI. 
+
+
