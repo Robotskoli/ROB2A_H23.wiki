@@ -7,13 +7,13 @@ Vægi þátta:
 1. Kóði 15 stig
 
 Það sem er metið er:
-- Fjöldi lína (hafa fáar), breytu og falla heiti (hafa lýsandi) taka út ónotaðan kóða
+- Fjöldi lína (hafa fáar), breytu og falla heiti (hafa lýsandi) taka út ónotaðan kóða.
 1. Flæðirit og eða sauðakóði 10 stig
 1. Virkni (myndband) 15 stig
 
-Við nýtum okkur **drivetrain** sem þið hafið kynnt ykkur, nýtið ykkur dæmin hér **File - Examples - Motion** til að koma ykkur af stað
+Við nýtum okkur **drivetrain** sem þið hafið kynnt ykkur, nýtið ykkur dæmin hér **File - Examples - Moving forward** til að koma ykkur af stað
 Kóðið robot þannig að hann keyri 0,5m fram og til baka síðan 1m fram og til baka o.s.fr þar til að komið er að 2,5m.
-Gerið sauðakóða og flæðirit áður en þið forritið og skilið í Innu Munið að kommenta kóðan ef þörf er á útskýringum hvað hann gerir, setjið gildi sem ekki breytast í t.d const int.  Hafið föll og breytur með lýsandi heiti og á ensku.
+Gerið sauðakóða og eða flæðirit áður en þið forritið og skilið í Innu Munið að kommenta kóðan ef þörf er á útskýringum hvað hann gerir, setjið gildi sem ekki breytast í t.d const int eða #define .  Hafið föll og breytur með lýsandi heiti og á ensku.
 Notið for-lúppu, while eða repeat. Gerið flæðiritið í http://draw.io  þegar búið farið í  
 File-export as - image og .png. Skilið vido af vélmenni leysa allar þrautinar setjið á YouTube og eða geymið í ykkar repository og skilið slóð á videóið í Innu.
 ATH! vélmennið verður að vera innan við 20cm frá upphafsstað í loka stöðu annars dregst 1 heill frá
