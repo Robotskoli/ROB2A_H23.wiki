@@ -5,8 +5,8 @@
 
 Vægi þátta:
 1. Kóði 15 stig
-* Það sem er metið er:
-- Fjöldi lína (hafa fáar), breytu og falla heiti (hafa lýsandi)
+- Það sem er metið er:
+-- Fjöldi lína (hafa fáar), breytu og falla heiti (hafa lýsandi)
 1. Flæðirit og eða sauðakóði 10 stig
 1. Virkni (myndband) 15 stig
 
