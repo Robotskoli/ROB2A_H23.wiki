@@ -17,6 +17,7 @@ Gerið sauðakóða og eða flæðirit áður en þið forritið og skilið í I
 Notið for-lúppu, while eða repeat. Gerið flæðiritið í http://draw.io  þegar búið farið í  
 File-export as - image og .png. Skilið vido af vélmenni leysa allar þrautinar setjið á YouTube og eða geymið í ykkar repository og skilið slóð á videóið í Innu.
 ATH! vélmennið verður að vera innan við 20cm frá upphafsstað í loka stöðu annars dregst 1 heill frá
+Dæmi um flæðirit og sudocode [hér](https://github.com/Robotskoli/Velmenni_1/blob/main/Untitled%20Diagram.drawio.png)
 ***
 
 **2. Hluti 60 stig af 100**
