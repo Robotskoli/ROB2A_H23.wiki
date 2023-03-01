@@ -11,4 +11,6 @@ Lesefnið er hér:
 1. [DC Vex mótor](https://kb.vex.com/hc/en-us/articles/360035591332-V5-Motor-Overview)
 1. [Gírar og hlutföll](https://kb.vex.com/hc/en-us/articles/360035590932-Using-Gear-Ratios-with-the-V5-Motor)
 1. Krafta sem verka á vélmenni, efni frá kennara (glósur)
-1. [Skynjarar](https://kb.vex.com/hc/en-us/categories/360002333191-V5?sc=vexcode-pro-v5) fléttið niður síðuna og finnið Sensors bæði V5 og 3.wire
+1. [Skynjarar V5](https://kb.vex.com/hc/en-us/articles/4401967256596-Overview-of-the-VEX-V5-Sensors)
+1. [Skynjarar 3.wire](https://kb.vex.com/hc/en-us/articles/4401967256596-Overview-of-the-VEX-V5-Sensors)
+*  erterter
