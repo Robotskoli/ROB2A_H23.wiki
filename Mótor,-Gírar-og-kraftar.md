@@ -13,5 +13,5 @@ Lesefnið er hér:
 1. Krafta sem verka á vélmenni, efni frá kennara (glósur)
 1. [Skynjarar V5](https://kb.vex.com/hc/en-us/articles/4401967256596-Overview-of-the-VEX-V5-Sensors)
 1. [Skynjarar almennt um 3.wire](https://kb.vex.com/hc/en-us/articles/4402846880788-Using-3-Wire-Digital-In-Digital-Out-Devices)
- - werwerwer
- - eqweqwe
+1. [Línu skynjari](https://kb.vex.com/hc/en-us/articles/360039287611-Using-the-V5-3-Wire-Line-Tracker)
+1. [Ljós skynjari](https://kb.vex.com/hc/en-us/articles/360039338891-Using-the-V5-3-Wire-Light-Sensor)
