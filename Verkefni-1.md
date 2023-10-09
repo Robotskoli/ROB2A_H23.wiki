@@ -1,5 +1,5 @@
 
-**Færslur og snúningar,  vægi 10% af loka einkunn**
+**Færslur og snúningar,  vægi 15% af loka einkunn**
 
 **1.hluti suiside 40 stig af 100**
 
