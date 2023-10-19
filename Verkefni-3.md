@@ -20,7 +20,7 @@ Skilið video af vélmenni leysa allar þrautinar setjið á YouTube og skilið 
 Skilið sauðakóða og eða flæðiriti https://www.draw.io/
 Skoðið vel: **File - Open Turtorial - Device Setup-Sensors**
 
-## Finna hlut, og lit hlutar 20 stig
+## Finna lit hlutar og tengja vision við farsíma 20 stig
 
 Lesið allt í lesefni áður en þið hefjið verkefni.
 
@@ -31,13 +31,13 @@ Lesefni
 
 Vægi þátta:
 1. Kóði 10stig
-1. Flæðirit og eða sauðakóði 0 stig
-1. Virkni (myndband) 10 stig
+1. Tengja vision við farsíma 5 stig
+1. Virkni (myndband) 5 stig
 
 Vision sensor er málið hér kynnið ykkur þetta **File - Open Turtorials - Configuring A VisionSensor**
 og þetta **File - Open Turtorials - Tuning A Vision Sensor** . Nýtið ykkur svo þennan kóða **File - Open Examples - Sensing - Detecting Objects(Vision)**
 Skilið video af vélmenni leysa allar þrautinar setjið á YouTube og skilið slóð á videóið í repo
-Hér er kóðin gefin en þið breytið þannig að öll skilaboð eru á íslensku.
+Hér er kóðin gefin en þið breytið þannig að öll skilaboð eru á íslensku. Sýnið kennara virkni vision og farsíma t.d keyra velmenni með fjarstýringu og nota farsíma hvert vélmennið er að fara.
 
 ## Vélmenni eltir hlut með ákveðin lit 30 stig
 Vægi þátta:
