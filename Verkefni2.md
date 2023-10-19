@@ -2,7 +2,7 @@
 
 Áður en þið byrjið kynnið ykkur þetta farið í *Open Turtorials - Device setup*
 
-**1.hluti 50 stig**
+**1.hluti 30 stig**
 
 Vægi þátta:
 1. Kóði 20 stig
@@ -14,7 +14,7 @@ Forritið einnig tvo hnappa fyrir arm þ.e lyfta ,síga og opna / loka kló. Skr
 Hér er kóði sem hjálpar :-) **File - Examples - Clawboat control**  kóðar sem hjálpa ykkur
 ***
 
-**2.hluti 50 stig**
+**2.hluti 30 stig**
 
 Vægi þátta:
 1. Kóði 20 stig
@@ -26,6 +26,15 @@ Hér eftir skulu öll verkefni vera þannig að hægt sé að stöðva vélmenni
 Ef ekki er neyðar-hnappur á vélmenni eða í kistu leitið þá til kennara.
 Gerið flæðiritið í http://draw.io þegar búið farið í  File-export as - image
 Skilið myndbandi af vélmenni leysa allar þrautinar setjið á YouTube og skilið slóð á myndband í repo.
+
+**3.hluti 40 stig**
+
+Búið til forrit fyrir vélmennið með falli sem tekur inn radíus á hring sem vélmennið keyrir þ.e í hring sem er með
+ákveðin radíus. Skila kóða og myndbandi, það sem hafa verður í huga er ummál hjóls á vélmenni þ.e hve marga snúninga hjól þarf
+að fara til að fara í hring með ákveðin radíus. Ath að innri hjól fara færri snæuninga en ytri hjól :-)
+
+1. Kóði 50 stig
+1. Virkni (myndband)  50 stig
 
 Gangi ykkur vel!
 
