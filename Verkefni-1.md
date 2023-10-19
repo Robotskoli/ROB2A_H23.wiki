@@ -2,10 +2,11 @@
 **Færslur og snúningar,  vægi 15% af loka einkunn**
 
 **1.hluti Hlaða (repo) 20 stig af 100**
+
 Búið til hlöðu í git (repository) gefið því nafnið Rob2 ath að hver nemandi hefur sitt repository. Gerið mig að collaborator (eirben) og hafið private.
 Öll verkefni kóði, myndband og sauðakóði á að vera þar og slóð skilað á innu fyrir hvert verkefni. Nemedur kóða hver fyrir sig en eiga samstarf og mega velja sameiginlegan kóða til að skila. Búið til möppur verkefni1.....verkefni5 og lokaverkefni í repo . Í verkefni1 möppu er kóði, myndband eða krækja í myndband flæðirit og sauðakóði á við allar möppur.
 
-**1.hluti suiside 30 stig af 100**
+**2.hluti suiside 30 stig af 100**
 
 Vægi þátta:
 1. Kóði 15 stig
@@ -22,7 +23,7 @@ ATH! vélmennið verður að vera innan við 20cm frá upphafsstað í loka stö
 Dæmi um flæðirit og sudocode [hér](https://github.com/Robotskoli/Velmenni_1/blob/main/Untitled%20Diagram.drawio.png)
 ***
 
-**2. Hluti 50 stig af 100**
+**3. Hluti 50 stig af 100**
 
 Vægi þátta:
 1. Kóði 25 stig
