@@ -1,5 +1,6 @@
 
 **Færslur og snúningar,  vægi 15% af loka einkunn**
+
 **1.hluti Hlaða (repo) 20 stig af 100**
 Búið til hlöðu í git (repository) gefið því nafnið Rob2 ath að hver nemandi hefur sitt repository. Gerið mig að collaborator (eirben) og hafið private.
 Öll verkefni kóði, myndband og sauðakóði á að vera þar og slóð skilað á innu fyrir hvert verkefni. Nemedur kóða hver fyrir sig en eiga samstarf og mega velja sameiginlegan kóða til að skila. Búið til möppur verkefni1.....verkefni5 og lokaverkefni í repo . Í verkefni1 möppu er kóði, myndband eða krækja í myndband flæðirit og sauðakóði á við allar möppur.
