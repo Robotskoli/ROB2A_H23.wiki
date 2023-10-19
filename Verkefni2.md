@@ -6,7 +6,7 @@
 
 Vægi þátta:
 1. Kóði 20 stig
-1. Flæðirit og eða sauðakóði 10 stig
+1. Md skjal fyrir takka 10 stig
 1. Virkni (myndband) 20 stig
 
 Forritið fjarstýringu þannig að báðir snúðar virka til að færa róbot fram og aftur sem og snúa.  
