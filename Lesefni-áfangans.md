@@ -4,6 +4,9 @@ Vex pro þar sem innbyggt er í það stillingar fyrir visionsensor, umhverfið 
 veljið **"Download VEXcode Pro V5 - v2.0.5"** fyrir windows.
 Skoðið vel efnið [hér](https://kb.vex.com/hc/en-us/articles/8608865978644-VS-Code-UI-Overview-for-V5#system-information-Gleb7) þar sem farið er í notkun á umhverfi.
 
+### V5 Klasar
+Skoðið vel þetta efni hér um Vex klasasafnið: [Vex Klasasafn](https://api.vexcode.cloud/v5/)
+
 #### Rafhlöður
 Lesefni um rafhlöðu er [hér](https://kb.vex.com/hc/en-us/articles/360035590152-Charging-the-V5-Battery), ef rafhlaða sýnir rautt ljós setjið rafhlöðu í hleðslu og resetið rafhlöðuna með því að stínga vír í gat á miðri rafhlöðunni vinstra-megin þá ætti hún að hlaða :-)
 Munið að hlaða eftir hvern tíma.
