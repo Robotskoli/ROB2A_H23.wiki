@@ -31,7 +31,7 @@ Skilið myndbandi af vélmenni leysa allar þrautinar setjið á YouTube og skil
 
 Búið til forrit fyrir vélmennið með falli sem tekur inn radíus á hring sem vélmennið keyrir þ.e í hring sem er með
 ákveðin radíus. Skila kóða og myndbandi, það sem hafa verður í huga er ummál hjóls á vélmenni þ.e hve marga snúninga hjól þarf
-að fara til að fara í hring með ákveðin radíus. Ath að innri hjól fara færri snæuninga en ytri hjól :-)
+að fara til að fara í hring með ákveðin radíus. Ath að innri hjól fara færri snúninga en ytri hjól :-)
 
 1. Kóði 50 stig
 1. Virkni (myndband)  50 stig
