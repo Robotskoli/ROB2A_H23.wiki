@@ -5,9 +5,9 @@
 **1.hluti 30 stig**
 
 Vægi þátta:
-1. Kóði 20 stig
-1. Md skjal fyrir takka 10 stig
-1. Virkni (myndband) 20 stig
+1. Kóði 40 stig
+1. Md skjal fyrir takka 20 stig
+1. Virkni (myndband) 40 stig
 
 Forritið fjarstýringu þannig að báðir snúðar virka til að færa róbot fram og aftur sem og snúa.  
 Forritið einnig tvo hnappa fyrir arm þ.e lyfta ,síga og opna / loka kló. Skráið niður í md skjal sem sýnir hvaða takki geri hvað.
