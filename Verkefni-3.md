@@ -48,3 +48,42 @@ Vægi þátta:
 Notið vision sensor í kóðanum ykkar til að láta vélmenni elta hlut með ákveðin lit og stoppar ef hlutur er innan við 40 cm frá
 og heldur áfram að elta ef meira en 40 cm. Vélmennið á að stoppa og bíða ef engin hlutur er í sjónmáli.
 Búið til sér task (thread) sem sér um að birta upplýsingar á skjá það sem vélmennið er að gera t.d beygi til hægri , fer áfram o.s.frv
+
+#### dæmi um kóða
+```C++
+  const int CENTER_FOV =158;
+  const int OFFSET_X = 15;
+int main() {
+  // Initializing Robot Configuration. DO NOT REMOVE!
+  vexcodeInit();
+
+
+
+  vexcodeInit();
+  
+  while(true){
+    Brain.Screen.clearLine();
+    Vision1.takeSnapshot(BLUE_2);
+    if(Vision1.largestObject.exists){
+      Brain.Screen.print(Vision1.largestObject.width);
+      if(Vision1.largestObject.width < 50){
+        RightMotor.spin(reverse);
+        LeftMotor.spin(reverse);
+      }
+      else if(Vision1.largestObject.centerX > CENTER_FOV + OFFSET_X){
+        RightMotor.spin(reverse);
+        LeftMotor.spin(forward);
+      }
+      else if (Vision1.largestObject.centerX < CENTER_FOV - OFFSET_X) {
+        RightMotor.spin(forward);
+        LeftMotor.spin(reverse);
+      }
+      else{
+        RightMotor.stop(brakeType::brake);
+        LeftMotor.stop(brakeType::brake);
+      }
+  }
+  
+  }
+}
+```
