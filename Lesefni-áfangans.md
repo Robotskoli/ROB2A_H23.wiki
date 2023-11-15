@@ -22,6 +22,6 @@ Lesefni fyrir stangakrafta er [hér](https://skyciv.com/docs/tutorials/truss-tut
 Prófað verður úr þessu efni með skriflegu prófi, nemendur eiga koma með skriffæri í alla tíma í vélmennumI. 
 
 ### Tíðnissvið fjarstýringa
-[Rafsegulrófið](https://github.com/Robotskoli/ROB2A_H22/wiki/T%C3%AD%C3%B0nisvi%C3%B0-fjarst%C3%BDringa)]
+[Rafsegulrófið](https://github.com/Robotskoli/ROB2A_H22/wiki/T%C3%AD%C3%B0nisvi%C3%B0-fjarst%C3%BDringa)
 
 
