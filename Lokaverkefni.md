@@ -19,7 +19,7 @@ Hver hópur eða einstaklingur hannar sitt eigið lokaverkefni þ.e þraut sem v
 
 [Flæðirit lokaverkefnis](https://github.com/Robotskoli/ROB2A_H22/blob/main/lokaverkefni.drawio.png)
 
-[Góð ráð](https://github.com/eirben/rob2a/blob/master/glaerur/Li%C3%B0sandi.pdf)
+[Góð ráð](https://github.com/eirben/rob2a/blob/master/glaerur/lausnaradferdir.pdf)
 
 Skil: wiki og slóð sett í Innu.
 
